@@ -1,0 +1,40 @@
+.modal {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1050;
+  display: block;
+  overflow: hidden;
+  -webkit-overflow-scrolling: touch;
+  outline: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background-color: rgb(30, 138, 132); */
+}
+
+.bg-green-100 {
+  background-color: #d1fae5 !important;
+}
+
+.bg-opacity-60 {
+  --tw-bg-opacity: 0.6 !important;
+}
+
+.bg-opacity-50 {
+  --tw-bg-opacity: 0.5 !important;
+}
+
+.bg-opacity-40 {
+  --tw-bg-opacity: 0.4 !important;
+}
+
+.bg-opacity-0 {
+  --tw-bg-opacity: 0 !important;
+}
+
+.full-viewport {
+  width: 100vw;
+}

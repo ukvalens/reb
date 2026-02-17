@@ -1,0 +1,272 @@
+[
+  {
+    "key": "TRAVELS",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "LEAVES",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "REQUEST_FOR_TRAVEL",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "REPORT_TRAVEL_RETURN",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "REQUEST_FOR_LEAVE",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "EMPLOYEE_TRAINING",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "EMPLOYEE_TRAVEL",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "TRAVEL_REQUEST_APPROVAL",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "EMPLOYEE_LEAVE",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "LEAVE_REQUEST_APPROVAL",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "REPORT_LEAVE_RETURN",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "LEAVE_RETURN_APPROVAL",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "TRAININGS_BY_UNIT",
+    "permission": {
+      "create": true,
+      "delete": false,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "EMPLOYEES_BY_UNIT",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "REPORT_ATTENDED_TRAINING",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "TRAINING_EVALUATION",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "CREATE_TRAINING_MENU",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "EMPLOYEE_BEHAVIORS",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "EMPLOYEES_TRAINING_PLANS",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "VIEW_COMPLAINTS_LIST",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "REPLY_COMPLAINT",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "VIEW_ALL_UNITS_COMPLAINTS",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "ADD_COMPLIANT",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "REGISTERED_COMPLAINTS",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "CUSTOMER_SUPPORT_STAFF_MONITORING",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "COMPANY_PRODUCT_PAGE",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  },
+  {
+    "key": "BROADCASTING_MESSAGES",
+    "permission": {
+      "create": true,
+      "delete": true,
+      "export": true,
+      "update": true,
+      "view": true
+    }
+  }
+]
